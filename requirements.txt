@@ -1,0 +1,6 @@
+# Grade editável estilo Excel (usa o Tkinter que já vem com o Python)
+tksheet
+# Exportar para .xlsx (Etapa 7)
+openpyxl
+# Testes automáticos (Etapa 4)
+pytest

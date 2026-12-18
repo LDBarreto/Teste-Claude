@@ -1,0 +1,56 @@
+{
+  "anexo": "IV",
+  "ano": 2018,
+  "fonte": "Planilha Simples Nacional 2018 - Anexo IV",
+  "tributos": ["IRPJ", "CSLL", "Cofins", "PIS/Pasep", "ISS"],
+  "faixas": [
+    {
+      "faixa": 1,
+      "limite_inferior": "0.00",
+      "limite_superior": "180000.00",
+      "aliquota_nominal": "4.50",
+      "valor_deduzir": "0.00",
+      "reparticao": {"IRPJ": "18.80", "CSLL": "15.20", "Cofins": "17.67", "PIS/Pasep": "3.83", "ISS": "44.50"}
+    },
+    {
+      "faixa": 2,
+      "limite_inferior": "180000.01",
+      "limite_superior": "360000.00",
+      "aliquota_nominal": "9.00",
+      "valor_deduzir": "8100.00",
+      "reparticao": {"IRPJ": "19.80", "CSLL": "15.20", "Cofins": "20.55", "PIS/Pasep": "4.45", "ISS": "40.00"}
+    },
+    {
+      "faixa": 3,
+      "limite_inferior": "360000.01",
+      "limite_superior": "720000.00",
+      "aliquota_nominal": "10.20",
+      "valor_deduzir": "12420.00",
+      "reparticao": {"IRPJ": "20.80", "CSLL": "15.20", "Cofins": "19.73", "PIS/Pasep": "4.27", "ISS": "40.00"}
+    },
+    {
+      "faixa": 4,
+      "limite_inferior": "720000.01",
+      "limite_superior": "1800000.00",
+      "aliquota_nominal": "14.00",
+      "valor_deduzir": "39780.00",
+      "reparticao": {"IRPJ": "17.80", "CSLL": "19.20", "Cofins": "18.90", "PIS/Pasep": "4.10", "ISS": "40.00"}
+    },
+    {
+      "faixa": 5,
+      "limite_inferior": "1800000.01",
+      "limite_superior": "3600000.00",
+      "aliquota_nominal": "22.00",
+      "valor_deduzir": "183780.00",
+      "reparticao": {"IRPJ": "18.80", "CSLL": "19.20", "Cofins": "18.08", "PIS/Pasep": "3.92", "ISS": "40.00"}
+    },
+    {
+      "faixa": 6,
+      "limite_inferior": "3600000.01",
+      "limite_superior": "4800000.00",
+      "aliquota_nominal": "33.00",
+      "valor_deduzir": "828000.00",
+      "reparticao": {"IRPJ": "53.50", "CSLL": "21.50", "Cofins": "20.55", "PIS/Pasep": "4.45", "ISS": "0.00"}
+    }
+  ]
+}
